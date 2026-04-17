@@ -1,0 +1,41 @@
+﻿
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\Background3D.jsx
+   1:25  error  'useState' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                no-unused-vars
+  20:25  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+  18 |       const positions = new Float32Array(5000 * 3);
+  19 |       for(let i=0; i<positions.length; i++){
+> 20 |         positions[i] = (Math.random() - 0.5) * 3;
+     |                         ^^^^^^^^^^^^^ Cannot call impure function
+  21 |       }
+  22 |       return positions;
+  23 |     }  react-hooks/purity
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\Button.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\Navbar.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\SectionHeader.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\sections\About.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\sections\Contact.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\sections\Hero.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\sections\Projects.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\HARSHITHA\OneDrive\Desktop\Harshitha-portfolio\harshitha-portfolio\src\components\sections\Skills.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 10 problems (10 errors, 0 warnings)
+
